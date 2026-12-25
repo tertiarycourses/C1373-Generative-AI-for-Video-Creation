@@ -1,6 +1,6 @@
 # Generative AI for Video Creation — Learner Guide
 
-**Course Code:** C1373  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v2.0 · 9 November 2026**
+**Course Code:** C1373  |  **Conducted by:** Tertiary Infotech Academy Pte Ltd (UEN 201200696W)  |  **Version v2.1 · 25 December 2026**
 
 ## Document Version Control Record
 
@@ -8,6 +8,7 @@
 |---|---|---|---|
 | 1.0 | 19 September 2026 | First release (VEED toolset, 12 labs). | Tertiary Infotech Academy |
 | 2.0 | 9 November 2026 | Rebuilt from the parent course's latest courseware: the whole pipeline now runs in Higgsfield (Supercomputer, Cinema Studio, Seedance 2.5, Draft mode, Elements), 10 labs including a mini capstone, one Higgsfield workflow screenshot per lab, and the ethics of GenAI video. | Tertiary Infotech Academy |
+| 2.1 | 25 December 2026 | Download links for LahLah Video (Mac and Windows) on new slide 8; login page updated; later slide numbers move up by one. | Tertiary Infotech Academy |
 
 ## Contents
 
@@ -69,6 +70,17 @@ Labs 1–3 cover stage 1 (script, shot list, standards and budget). Lab 4 covers
 - Budget guide: a 15-second Seedance 2.5 Draft (480p) costs about 45 credits; the 1080p final of the same 15 s about 240 (read on Higgsfield, 9 Nov 2026). Labs 1–9 are designed around Draft takes, with one or two 1080p finals.
 - Optional for Lab 9: a TikTok account to connect in Higgsfield (post as private or only-me in class).
 - Reference: Higgsfield API docs — https://docs.higgsfield.ai/docs (authentication, requests, polling, webhooks, model endpoints); Supercomputer and Skills — https://higgsfield.ai/supercomputer-intro
+
+**Software Download (optional): LahLah Video**
+
+LahLah Video is a free video editor for Mac and Windows. Every lab runs in Higgsfield, so you do not need it to finish the course. Use it afterwards to join your clips and add captions and music on your own computer. The links are also on slide 8.
+
+- LahLah Video, Mac, M1 chip or newer: [Download LahLahVideo_aarch64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_aarch64.dmg)
+- LahLah Video, Mac, Intel chip: [Download LahLahVideo_x64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64.dmg)
+- LahLah Video, Windows 10 or 11: [Download LahLahVideo_x64-setup.exe](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64-setup.exe)
+- LahLah Video, source code and help: [https://github.com/alfredang/LahLahVideo](https://github.com/alfredang/LahLahVideo)
+
+If your computer warns you on first start: on a Mac open System Settings > Privacy & Security and click Open Anyway; on Windows click More info, then Run anyway.
 
 **Conventions used in every lab**
 

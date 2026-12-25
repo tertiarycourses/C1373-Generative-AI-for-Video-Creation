@@ -6,3 +6,13 @@ courseware/qa-temp/
 source-wsq/
 tmp/
 ~$*
+.env
+.env.*
+/.claude/
+/CLAUDE.md
+assessment/
+/reference/
+archive/
+**/FG-*
+**/AP-*
+* [2-9].*

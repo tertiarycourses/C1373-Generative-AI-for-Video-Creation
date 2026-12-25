@@ -8,7 +8,7 @@ Script, cast, shoot, fix and publish a 15-second film in one AI studio: Higgsfie
 | Programme | Non-WSQ |
 | Duration | 2 days / 15 hours (9:30am – 5:30pm) |
 | Registration | [View course details and register](https://www.tertiarycourses.com.sg/generative-ai-for-video-creation.html) |
-| Courseware version | v2.0 · 9 November 2026 |
+| Courseware version | v2.1 · 25 December 2026 |
 
 ## About the course
 
@@ -67,11 +67,22 @@ Ten labs, all in Higgsfield; Lab 10 is a mini capstone. Every prompt is on one c
 - Budget guide: a 15-second Seedance 2.5 Draft costs about 45 credits; the 1080p final about 240.
 - Reference: [Higgsfield API docs](https://docs.higgsfield.ai/docs) · [Supercomputer and Skills](https://higgsfield.ai/supercomputer-intro).
 
+## Software Download (optional): LahLah Video
+
+LahLah Video is a free video editor for Mac and Windows. Every lab runs in Higgsfield, so you do not need it to finish the course. Use it afterwards to join your clips and add captions and music on your own computer. The links are also on slide 8.
+
+- LahLah Video, Mac, M1 chip or newer: [Download LahLahVideo_aarch64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_aarch64.dmg)
+- LahLah Video, Mac, Intel chip: [Download LahLahVideo_x64.dmg](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64.dmg)
+- LahLah Video, Windows 10 or 11: [Download LahLahVideo_x64-setup.exe](https://github.com/alfredang/LahLahVideo/releases/latest/download/LahLahVideo_x64-setup.exe)
+- LahLah Video, source code and help: [https://github.com/alfredang/LahLahVideo](https://github.com/alfredang/LahLahVideo)
+
+If your computer warns you on first start: on a Mac open System Settings > Privacy & Security and click Open Anyway; on Windows click More info, then Run anyway.
+
 ## Public courseware package
 
 | Item | Files |
 |---|---|
-| Slide deck (v2.0) | [PPTX](<courseware/Generative AI for Video Creation-v2.0.pptx>) · [PDF](<courseware/Generative AI for Video Creation-v2.0.pdf>) |
+| Slide deck (v2.1) | [PPTX](<courseware/Generative AI for Video Creation-v2.1.pptx>) · [PDF](<courseware/Generative AI for Video Creation-v2.1.pdf>) |
 | Learner Guide | [DOCX](<courseware/LG-Generative AI for Video Creation.docx>) · [PDF](<courseware/LG-Generative AI for Video Creation.pdf>) · [Markdown](<LG-Generative AI for Video Creation.md>) |
 | Lesson Plan | [DOCX](<courseware/LP-Generative AI for Video Creation.docx>) · [PDF](<courseware/LP-Generative AI for Video Creation.pdf>) |
 | Demo films | [SOLA product ad (15 s)](<courseware/assets/videos/marketing-sola-15s-h264.mp4>) · [Ringfall sci-fi scene (15 s)](<courseware/assets/videos/scifi-ring-15s-h264.mp4>) |
